@@ -5,8 +5,7 @@
 git clone https://github.com/andlo/ovos-skill-calculator.git
 cd ovos-skill-calculator
 python3 -m venv .venv && source .venv/bin/activate
-pip install -e .
-pip install -r requirements-test.txt
+pip install -e ".[test]"
 ```
 
 ## Running tests
@@ -35,23 +34,18 @@ input.
    any operation-specific edge case (like divide-by-zero or negative
    square roots).
 
-## Versioning
+## Versioning and releasing
 
-`version.py` follows `VERSION_MAJOR.VERSION_MINOR.VERSION_BUILD[aVERSION_ALPHA]`.
+The version is `version` in `pyproject.toml` (PEP 440: `0.1.0a1`, `0.1.0`).
+Pushing a tag `vX.Y.Z` that matches it runs the tests, builds the wheel,
+publishes it to PyPI (trusted publishing) and makes a GitHub release with the
+commits since the previous tag - see `.github/workflows/publish.yml`.
 
-## Releasing
-
-Releases are tag-triggered (`v*`):
 ```bash
-git add version.py
-git commit -m "chore: bump version to 0.0.X"
-git tag vX.Y.Z
+git commit -am "0.1.0a2"
+git tag v0.1.0a2
 git push && git push --tags
 ```
-Triggers `.github/workflows/test.yml` then `.github/workflows/publish.yml`
-(PyPI via trusted publishing - see `ovos-skill-convert`'s
-DEVELOPMENT.md for the one-time PyPI setup needed before the first
-tagged release).
 
 ## Style / conventions
 

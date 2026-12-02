@@ -4,7 +4,10 @@ A basic calculator for OVOS - "what is 15 times 23", "what is the
 square root of 144", "what is 20 percent of 150". Fully offline, pure
 arithmetic, no external dependencies beyond number parsing.
 
-[![Tests](https://github.com/andlo/ovos-skill-calculator/actions/workflows/test.yml/badge.svg)](https://github.com/andlo/ovos-skill-calculator/actions/workflows/test.yml)
+It is made for [Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in
+the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).
+
+[![Build](https://github.com/andlo/ovos-skill-calculator/actions/workflows/publish.yml/badge.svg)](https://github.com/andlo/ovos-skill-calculator/actions/workflows/publish.yml)
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-calculator.svg)](https://pypi.org/project/ovos-skill-calculator/)
 
 ## Usage
@@ -48,7 +51,7 @@ that issue is picked up.
 questions confirmed to sometimes get intercepted by a platform-level
 semantic router (`ovos-m2v-pipeline-high`) before this skill's own
 Padatious intents get a chance - see
-[ovos-skill-geometry](https://github.com/andlo/ovos-skill-geometry)'s
+[ovos-skill-geometry](https://github.com/emkay-voice/ovos-skill-geometry)'s
 DEVELOPMENT.md for the full live-tested finding. `handle_common_query()`
 reuses the exact literal anchor words each intent file already has
 (plus/minus/times/...) as regex patterns, so it's not a second
@@ -69,3 +72,7 @@ See [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Tags
 #calculator #math #arithmetic
+
+## Licence
+
+Apache-2.0
