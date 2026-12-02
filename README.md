@@ -7,7 +7,7 @@ arithmetic, no external dependencies beyond number parsing.
 It is made for [Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in
 the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).
 
-[![Build](https://github.com/andlo/ovos-skill-calculator/actions/workflows/publish.yml/badge.svg)](https://github.com/andlo/ovos-skill-calculator/actions/workflows/publish.yml)
+[![Build](https://github.com/emkay-voice/ovos-skill-calculator/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-calculator/actions/workflows/publish.yml)
 [![PyPI version](https://img.shields.io/pypi/v/ovos-skill-calculator.svg)](https://pypi.org/project/ovos-skill-calculator/)
 
 ## Usage
@@ -36,7 +36,7 @@ anchor-word pattern every other intent in this project family uses
 
 ## A rough edge fixed here (tracked as an issue elsewhere)
 
-[ovos-skill-convert](https://github.com/andlo/ovos-skill-convert)
+[ovos-skill-convert](https://github.com/emkay-voice/ovos-skill-convert)
 has an open issue for a cosmetic rough edge: whole-number results
 spoken with a trailing ".0" (e.g. "10.0" instead of "10"), because
 Python's default float formatting was used as-is. This skill avoids

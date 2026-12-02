@@ -2,7 +2,7 @@
 
 ## Setup
 ```bash
-git clone https://github.com/andlo/ovos-skill-calculator.git
+git clone https://github.com/emkay-voice/ovos-skill-calculator.git
 cd ovos-skill-calculator
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[test]"
