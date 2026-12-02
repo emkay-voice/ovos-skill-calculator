@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-calculator.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-calculator",
+  "package_name": "ovos-skill-calculator",
+  "pip_spec": "ovos-skill-calculator",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Calcolatrice",
+  "description": "Una calcolatrice - calcoli, percentuali, quadrati e radici a voce. Completamente offline.",
+  "examples": [
+    "quanto fa 15 per 23",
+    "qual è la radice quadrata di 144",
+    "quanto è il 20 per cento di 150"
+  ],
+  "tags": [
+    "calculator",
+    "math",
+    "arithmetic",
+    "utility",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png"
+}

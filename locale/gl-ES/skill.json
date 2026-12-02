@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-calculator.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-calculator",
+  "package_name": "ovos-skill-calculator",
+  "pip_spec": "ovos-skill-calculator",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Calculadora",
+  "description": "Unha calculadora - contas, porcentaxes, cadrados e raíces coa voz. Totalmente sen conexión.",
+  "examples": [
+    "canto é 15 por 23",
+    "cal é a raíz cadrada de 144",
+    "canto é o 20 por cento de 150"
+  ],
+  "tags": [
+    "calculator",
+    "math",
+    "arithmetic",
+    "utility",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png"
+}

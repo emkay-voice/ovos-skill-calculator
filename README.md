@@ -2,7 +2,9 @@
 
 A basic calculator for OVOS - "what is 15 times 23", "what is the
 square root of 144", "what is 20 percent of 150". Fully offline, pure
-arithmetic, no external dependencies beyond number parsing.
+arithmetic, no external dependencies beyond number parsing. In all of
+Emkay's languages: English, Danish, German, Spanish, French, Italian,
+Dutch, Portuguese (Brazil and Portugal), Catalan, Galician and Basque.
 
 It is made for [Emkay](https://github.com/emkay-voice/emkay), OpenVoiceOS in
 the browser, and works on any [OpenVoiceOS](https://openvoiceos.org).

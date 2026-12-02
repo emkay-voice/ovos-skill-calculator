@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-calculator.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-calculator",
+  "package_name": "ovos-skill-calculator",
+  "pip_spec": "ovos-skill-calculator",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Rekenmachine",
+  "description": "Een rekenmachine - rekenen, procenten, kwadraten en wortels met je stem. Volledig offline.",
+  "examples": [
+    "hoeveel is 15 keer 23",
+    "wat is de wortel van 144",
+    "hoeveel is 20 procent van 150"
+  ],
+  "tags": [
+    "calculator",
+    "math",
+    "arithmetic",
+    "utility",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png"
+}

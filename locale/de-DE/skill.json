@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-calculator.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-calculator",
+  "package_name": "ovos-skill-calculator",
+  "pip_spec": "ovos-skill-calculator",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Taschenrechner",
+  "description": "Ein Taschenrechner - rechnen, Prozent, Quadrat und Wurzel per Stimme. Vollständig offline.",
+  "examples": [
+    "was ist 15 mal 23",
+    "was ist die wurzel aus 144",
+    "was sind 20 prozent von 150"
+  ],
+  "tags": [
+    "calculator",
+    "math",
+    "arithmetic",
+    "utility",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png"
+}

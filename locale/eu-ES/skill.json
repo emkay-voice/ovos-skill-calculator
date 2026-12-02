@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-calculator.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-calculator",
+  "package_name": "ovos-skill-calculator",
+  "pip_spec": "ovos-skill-calculator",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalkulagailua",
+  "description": "Kalkulagailu bat - kalkuluak, ehunekoak, karratuak eta erroak ahotsez. Konexiorik gabe.",
+  "examples": [
+    "zenbat da 15 bider 23",
+    "zein da 144 zenbakiaren erro karratua"
+  ],
+  "tags": [
+    "calculator",
+    "math",
+    "arithmetic",
+    "utility",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png"
+}

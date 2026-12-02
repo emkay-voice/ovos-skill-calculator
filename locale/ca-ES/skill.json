@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-calculator.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-calculator",
+  "package_name": "ovos-skill-calculator",
+  "pip_spec": "ovos-skill-calculator",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Calculadora",
+  "description": "Una calculadora - càlculs, percentatges, quadrats i arrels amb la veu. Totalment fora de línia.",
+  "examples": [
+    "quant fa 15 per 23",
+    "quina és l'arrel quadrada de 144",
+    "quant és el 20 per cent de 150"
+  ],
+  "tags": [
+    "calculator",
+    "math",
+    "arithmetic",
+    "utility",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png"
+}

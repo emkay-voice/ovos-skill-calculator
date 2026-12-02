@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-calculator.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-calculator",
+  "package_name": "ovos-skill-calculator",
+  "pip_spec": "ovos-skill-calculator",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Calculadora",
+  "description": "Una calculadora - operaciones, porcentajes, cuadrados y raíces por voz. Totalmente sin conexión.",
+  "examples": [
+    "cuánto es 15 por 23",
+    "cuál es la raíz cuadrada de 144",
+    "cuánto es el 20 por ciento de 150"
+  ],
+  "tags": [
+    "calculator",
+    "math",
+    "arithmetic",
+    "utility",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png"
+}
