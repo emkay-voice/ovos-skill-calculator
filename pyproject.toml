@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-calculator"
-version = "0.1.0a1"
+version = "0.1.0"
 description = "A basic calculator - add, subtract, multiply, divide, percentages, squares, square roots. Fully offline."
 readme = "README.md"
 license = {text = "Apache-2.0"}
