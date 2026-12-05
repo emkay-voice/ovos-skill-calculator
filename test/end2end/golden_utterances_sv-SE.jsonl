@@ -1,0 +1,10 @@
+{"utterance": "vad är 12 plus 4", "lang": "sv-SE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "add", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad blir 7 plus 15", "lang": "sv-SE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "add", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är 7 delat med 15", "lang": "sv-SE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "divide", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är 250 dividerat med 8", "lang": "sv-SE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "divide", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är 3,5 gånger 2", "lang": "sv-SE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "multiply", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är 99 multiplicerat med 11", "lang": "sv-SE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "multiply", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är 12 procent av 4", "lang": "sv-SE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "percentage", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är 7 i kvadrat", "lang": "sv-SE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "square", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är kvadratroten ur 250", "lang": "sv-SE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "square_root", "machine_generated": true, "needs_manual": true}
+{"utterance": "vad är 3,5 minus 15", "lang": "sv-SE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "subtract", "machine_generated": true, "needs_manual": true}

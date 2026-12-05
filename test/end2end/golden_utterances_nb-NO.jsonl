@@ -1,0 +1,10 @@
+{"utterance": "hva er 12 pluss 4", "lang": "nb-NO", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "add", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva blir 7 pluss 15", "lang": "nb-NO", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "add", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er 7 delt på 15", "lang": "nb-NO", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "divide", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er 250 dividert med 8", "lang": "nb-NO", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "divide", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er 3,5 ganger 2", "lang": "nb-NO", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "multiply", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er 99 multiplisert med 11", "lang": "nb-NO", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "multiply", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er 12 prosent av 4", "lang": "nb-NO", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "percentage", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er 7 i andre", "lang": "nb-NO", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "square", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er kvadratroten av 250", "lang": "nb-NO", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "square_root", "machine_generated": true, "needs_manual": true}
+{"utterance": "hva er 3,5 minus 15", "lang": "nb-NO", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "subtract", "machine_generated": true, "needs_manual": true}

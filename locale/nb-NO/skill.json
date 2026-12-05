@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-calculator.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-calculator",
+  "package_name": "ovos-skill-calculator",
+  "pip_spec": "ovos-skill-calculator",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalkulator",
+  "description": "En enkel kalkulator – pluss, minus, ganger, divisjon, prosent, kvadrat, kvadratrot. Helt uten nett.",
+  "examples": [
+    "hva er 15 ganger 23",
+    "hva er kvadratroten av 144",
+    "hva er 20 prosent av 150"
+  ],
+  "tags": [
+    "kalkulator",
+    "matematikk",
+    "regning",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png"
+}

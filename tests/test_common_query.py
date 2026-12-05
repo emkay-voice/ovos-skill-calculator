@@ -81,3 +81,14 @@ def test_common_query_danish(skill):
 def test_common_query_falls_back_to_english_for_unknown_lang(skill):
     # lang not in CALC_PATTERNS -> falls back to en-us patterns
     assert skill.handle_common_query("what is 5 plus 6", "xx-xx") == ("11", 0.8)
+
+
+def test_swedish_and_norwegian(skill):
+    """Swedish and Norwegian Bokmål (machine translated): digits with a
+    decimal comma and spoken numbers, as in Danish."""
+    assert skill.handle_common_query("vad är 5 gånger 6", "sv-se") == ("30", 0.8)
+    assert skill.handle_common_query("vad är kvadratroten ur 144", "sv-se") == ("12", 0.8)
+    assert skill.handle_common_query("vad blir tjugofem minus 3,5", "sv-se") == ("21.5", 0.8)
+    assert skill.handle_common_query("hva er 5 ganger 6", "nb-no") == ("30", 0.8)
+    assert skill.handle_common_query("hva er kvadratroten av 144", "nb-no") == ("12", 0.8)
+    assert skill.handle_common_query("hva er 20 prosent av 150", "nb-no") == ("30", 0.8)

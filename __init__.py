@@ -114,6 +114,29 @@ CALC_PATTERNS = {
         (re.compile(r"^hvad er (.+) i anden$", re.I), "square"),
         (re.compile(r"^hvad er kvadratroden af (.+)$", re.I), "square_root"),
     ],
+    # Swedish and Norwegian Bokmål are machine translated (emkay-voice/design#3)
+    "sv-se": [
+        (re.compile(r"^vad (?:är|blir) (.+) plus (.+)$", re.I), "add"),
+        (re.compile(r"^vad (?:är|blir) (.+) minus (.+)$", re.I), "subtract"),
+        (re.compile(r"^vad (?:är|blir) (.+) multiplicerat med (.+)$", re.I), "multiply"),
+        (re.compile(r"^vad (?:är|blir) (.+) gånger (.+)$", re.I), "multiply"),
+        (re.compile(r"^vad (?:är|blir) (.+) dividerat med (.+)$", re.I), "divide"),
+        (re.compile(r"^vad (?:är|blir) (.+) delat med (.+)$", re.I), "divide"),
+        (re.compile(r"^vad (?:är|blir) (.+) procent av (.+)$", re.I), "percentage"),
+        (re.compile(r"^vad (?:är|blir) (.+) i kvadrat$", re.I), "square"),
+        (re.compile(r"^vad (?:är|blir) (?:kvadrat)?roten ur (.+)$", re.I), "square_root"),
+    ],
+    "nb-no": [
+        (re.compile(r"^hva (?:er|blir) (.+) pluss (.+)$", re.I), "add"),
+        (re.compile(r"^hva (?:er|blir) (.+) minus (.+)$", re.I), "subtract"),
+        (re.compile(r"^hva (?:er|blir) (.+) multiplisert med (.+)$", re.I), "multiply"),
+        (re.compile(r"^hva (?:er|blir) (.+) ganger (.+)$", re.I), "multiply"),
+        (re.compile(r"^hva (?:er|blir) (.+) dividert med (.+)$", re.I), "divide"),
+        (re.compile(r"^hva (?:er|blir) (.+) delt på (.+)$", re.I), "divide"),
+        (re.compile(r"^hva (?:er|blir) (.+) prosent av (.+)$", re.I), "percentage"),
+        (re.compile(r"^hva (?:er|blir) (.+) i andre$", re.I), "square"),
+        (re.compile(r"^hva (?:er|blir) (?:kvadrat)?roten av (.+)$", re.I), "square_root"),
+    ],
 }
 
 
