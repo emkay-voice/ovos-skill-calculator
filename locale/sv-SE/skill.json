@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-calculator.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-calculator",
+  "package_name": "ovos-skill-calculator",
+  "pip_spec": "ovos-skill-calculator",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Miniräknare",
+  "description": "En enkel miniräknare – plus, minus, gånger, division, procent, kvadrat, kvadratrot. Helt offline.",
+  "examples": [
+    "vad är 15 gånger 23",
+    "vad är kvadratroten ur 144",
+    "vad är 20 procent av 150"
+  ],
+  "tags": [
+    "miniräknare",
+    "matematik",
+    "räkning",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png"
+}
