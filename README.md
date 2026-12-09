@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#4085DB' width='50' height='50' style='vertical-align:bottom'/> Calculator
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-calculator/main/icon.png' card_color='#4085DB' width='50' height='50' style='vertical-align:bottom'/> Calculator
 
 A basic calculator for OVOS - "what is 15 times 23", "what is the
 square root of 144", "what is 20 percent of 150". Fully offline, pure
@@ -67,7 +67,7 @@ pip install ovos-skill-calculator
 
 ## Development
 
-See [DEVELOPMENT.md](DEVELOPMENT.md).
+See [DEVELOPMENT.md](https://github.com/emkay-voice/ovos-skill-calculator/blob/main/DEVELOPMENT.md).
 
 ## Category
 **Utility**
