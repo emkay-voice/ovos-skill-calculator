@@ -1,0 +1,3 @@
+{"utterance": "combien font 15 fois 23", "lang": "fr-FR", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "multiply.intent", "machine_generated": true}
+{"utterance": "combien font 20 pour cent de 150", "lang": "fr-FR", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "percentage.intent", "machine_generated": true}
+{"utterance": "quelle est la racine carrée de 144", "lang": "fr-FR", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "square_root.intent", "machine_generated": true}

@@ -1,0 +1,3 @@
+{"utterance": "was ist 15 mal 23", "lang": "de-DE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "multiply.intent", "machine_generated": true}
+{"utterance": "was sind 20 prozent von 150", "lang": "de-DE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "percentage.intent", "machine_generated": true}
+{"utterance": "was ist die wurzel aus 144", "lang": "de-DE", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "square_root.intent", "machine_generated": true}

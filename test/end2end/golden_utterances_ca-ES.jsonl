@@ -1,0 +1,4 @@
+{"utterance": "quant fa 15 per 23", "lang": "ca-ES", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "multiply.intent", "machine_generated": true}
+{"utterance": "quant és el 20 per cent de 150", "lang": "ca-ES", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "multiply.intent", "machine_generated": true}
+{"utterance": "quant és el 20 per cent de 150", "lang": "ca-ES", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "percentage.intent", "machine_generated": true}
+{"utterance": "quina és l'arrel quadrada de 144", "lang": "ca-ES", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "square_root.intent", "machine_generated": true}

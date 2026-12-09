@@ -1,0 +1,3 @@
+{"utterance": "hoeveel is 15 keer 23", "lang": "nl-NL", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "multiply.intent", "machine_generated": true}
+{"utterance": "hoeveel is 20 procent van 150", "lang": "nl-NL", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "percentage.intent", "machine_generated": true}
+{"utterance": "wat is de wortel van 144", "lang": "nl-NL", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "square_root.intent", "machine_generated": true}

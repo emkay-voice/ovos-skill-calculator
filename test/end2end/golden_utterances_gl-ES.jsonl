@@ -1,0 +1,3 @@
+{"utterance": "canto é 15 por 23", "lang": "gl-ES", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "multiply.intent", "machine_generated": true}
+{"utterance": "canto é o 20 por cento de 150", "lang": "gl-ES", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "percentage.intent", "machine_generated": true}
+{"utterance": "cal é a raíz cadrada de 144", "lang": "gl-ES", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "square_root.intent", "machine_generated": true}

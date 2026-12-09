@@ -1,0 +1,3 @@
+{"utterance": "cuánto es 15 por 23", "lang": "es-ES", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "multiply.intent", "machine_generated": true}
+{"utterance": "cuánto es el 20 por ciento de 150", "lang": "es-ES", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "percentage.intent", "machine_generated": true}
+{"utterance": "cuál es la raíz cuadrada de 144", "lang": "es-ES", "skill_id": "ovos-skill-calculator.emkay-voice", "intent_label": "square_root.intent", "machine_generated": true}
